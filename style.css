@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    width: 100%;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    color: var(--color3);
+    position: relative;
+    background-image: linear-gradient(to right , rgb(1, 173, 122) , rgb(0, 59, 20));
+}
+
+
+
+.container{
+    position: absolute;
+    visibility: hidden;
+    width: 300px;
+    border-radius: 10px;
+    padding: 15px 0 15px 10px;
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.205) 0px 2px 8px 0px;
+}
+
+
+.container .menu {
+    list-style-type: none;
+    padding: 0 5px;
+}
+
+.menu .item {
+    padding: 5px 0 5px 5px;
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.menu .item.share{
+    justify-content:space-between;
+}
+
+
+.menu .item.share div i{
+    font-size: 16px;
+}
+
+
+.menu .item i{
+    padding-right: 10px;
+    font-size: 19px;
+}
+
+.menu .item:hover{
+    background-color: #eeeeee;
+}
+
+
+.menu .setting{
+    border-top: 1px solid #ccc;
+    margin: 10px 0;
+    padding-top: 10px;
+}
+
+
+
+.menu .share{
+    position: relative;
+}
+
+
+.menu .share .share-list{
+    visibility: hidden;
+    list-style-type: none;
+    position: absolute;
+    top: 0px;
+    left: 285px;
+    padding: 15px 20px 15px 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.share-list .sub-item{
+    margin-top: 8px;
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+}
+
+.menu .share:hover .share-list{
+    visibility: visible;
+}
